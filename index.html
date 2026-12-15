@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0a08">
+  <meta name="description" content="Core Agency — маркетинговое агентство полного цикла.">
+  <title>Core Agency — Растим прибыль через бренд</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/template.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+    <div class="site">
+      <canvas class="starfield" aria-hidden="true" width="1440" height="900"></canvas>
+      <div class="sun" aria-hidden="true"><span class="sun-glow"></span><span class="sun-rays"></span><span class="sun-core"></span></div>
+      <div class="noise"></div>
+      <header class="nav">
+        <a href="#hero" class="nav-logo"><img src="assets/images/logo.svg" class="nav-logo-mark" alt="Core Agency">Core<span>Agency</span></a>
+        <nav class="nav-links"><a href="#hero">Главная</a><a href="#services">Услуги</a><a href="#cases">Кейсы</a><a href="#packages">Пакеты</a><a href="#contact">Контакты</a></nav>
+        <div class="nav-right">
+          <a href="#contact" class="btn btn-primary nav-cta">Обсудить проект</a>
+          <button class="nav-burger" aria-label="Меню" type="button" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+        </div>
+      </header>
+      <div class="nav-overlay" id="mobile-menu" inert="">
+        <nav class="nav-overlay-links"><a href="#hero" style="transition-delay: 0.05s;"><span class="ov-num">01</span>Главная</a><a href="#services" style="transition-delay: 0.1s;"><span class="ov-num">02</span>Услуги</a><a href="#cases" style="transition-delay: 0.15s;"><span class="ov-num">03</span>Кейсы</a><a href="#packages" style="transition-delay: 0.2s;"><span class="ov-num">04</span>Пакеты</a><a href="#contact" style="transition-delay: 0.25s;"><span class="ov-num">05</span>Контакты</a></nav>
+        <div class="nav-overlay-foot"><a href="https://t.me/filbaki" target="_blank" rel="noreferrer">Написать в Telegram →</a><span>ПОЛНЫЙ ЦИКЛ. РЕЗУЛЬТАТЫ.</span></div>
+      </div>
+      <main>
+        <div class="site-planets" aria-hidden="true"><span class="planet planet--mercury"></span><span class="planet planet--venus"></span><span class="planet planet--earth"><span class="planet-earth-glow"></span></span><span class="planet planet--jupiter"></span><span class="planet planet--saturn"><span class="planet-ring"></span></span><span class="planet planet--uranus"></span></div>
+        <div class="scroll-thread" aria-hidden="true"><svg class="scroll-thread-svg" viewbox="0 0 100 1000" fill="none" preserveaspectratio="none"><defs><lineargradient id="thread-grad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="var(--accent2)" stop-opacity="0.12"></stop><stop offset="20%" stop-color="var(--accent)" stop-opacity="0.6"></stop><stop offset="55%" stop-color="var(--accent2)" stop-opacity="0.55"></stop><stop offset="85%" stop-color="var(--accent)" stop-opacity="0.6"></stop><stop offset="100%" stop-color="var(--accent3)" stop-opacity="0.12"></stop></lineargradient><filter id="thread-glow" x="-60%" y="-60%" width="220%" height="220%"><fegaussianblur stddeviation="1.6" result="b"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs><path class="scroll-thread-path" d="M50 -40
+               C 90 60, 92 120, 60 180
+               S 6 255, 12 325
+               S 80 405, 86 478
+               S 28 552, 20 622
+               S 82 698, 76 770
+               S 22 845, 40 912
+               S 72 972, 52 1040" stroke="url(#thread-grad)" stroke-width="2" stroke-linecap="round" filter="url(#thread-glow)" vector-effect="non-scaling-stroke"></path></svg></div>
+        <section class="hero" id="hero">
+          <div class="hero-scene">
+            <div class="hero-planet" aria-hidden="true"></div>
+            <div class="hero-scene-glow"></div>
+          </div>
+          <div class="container hero-inner">
+            <h1 class="hero-title">Растим прибыль<br>через <span class="gradient-text">бренд</span></h1>
+            <blockquote class="hero-quote"><p class="hero-quote-main">Мы не придумываем компании — мы строим <strong>системы, которые продают без нас</strong></p></blockquote>
+            <div class="hero-cta"><a class="btn btn-primary" href="#contact">Обсудить проект</a><a class="btn btn-ghost" href="#services">Наши услуги</a></div>
+            <div class="hero-badge badge"><span class="pulse-dot"></span>ПРИНИМАЕМ НОВЫЕ ПРОЕКТЫ</div>
+          </div>
+          <a class="hero-scroll" aria-label="Листайте вниз" href="#stats"><span class="hero-scroll-text">ЛИСТАЙТЕ ВНИЗ</span><span class="hero-scroll-line"></span></a>
+          <div class="hero-marquee marquee" aria-hidden="true">
+            <div class="marquee__track"><span class="hero-marquee-item">ПРОДВИЖЕНИЕ<span class="hero-marquee-star">✦</span></span><span class="hero-marquee-item">АВТОМАТИЗАЦИЯ<span class="hero-marquee-star">✦</span></span><span class="hero-marquee-item">ВИЗУАЛЬНЫЙ ДИЗАЙН<span class="hero-marquee-star">✦</span></span><span class="hero-marquee-item">ТАРГЕТИРОВАННАЯ РЕКЛАМА<span class="hero-marquee-star">✦</span></span><span class="hero-marquee-item">CRM-СИСТЕМЫ<span class="hero-marquee-star">✦</span></span><span class="hero-marquee-item">ЧАТ-БОТЫ<span class="hero-marquee-star">✦</span></span><span class="hero-marquee-item">БРЕНДИНГ<span class="hero-marquee-star">✦</span></span><span class="hero-marquee-item">КОНТЕНТ-МАРКЕТИНГ<span class="hero-marquee-star">✦</span></span><span class="hero-marquee-item">TELEGRAM-МАРКЕТИНГ<span class="hero-marquee-star">✦</span></span></div>
+            <div class="marquee__track" aria-hidden="true"><span class="hero-marquee-item">ПРОДВИЖЕНИЕ<span class="hero-marquee-star">✦</span></span><span class="hero-marquee-item">АВТОМАТИЗАЦИЯ<span class="hero-marquee-star">✦</span></span><span class="hero-marquee-item">ВИЗУАЛЬНЫЙ ДИЗАЙН<span class="hero-marquee-star">✦</span></span><span class="hero-marquee-item">ТАРГЕТИРОВАННАЯ РЕКЛАМА<span class="hero-marquee-star">✦</span></span><span class="hero-marquee-item">CRM-СИСТЕМЫ<span class="hero-marquee-star">✦</span></span><span class="hero-marquee-item">ЧАТ-БОТЫ<span class="hero-marquee-star">✦</span></span><span class="hero-marquee-item">БРЕНДИНГ<span class="hero-marquee-star">✦</span></span><span class="hero-marquee-item">КОНТЕНТ-МАРКЕТИНГ<span class="hero-marquee-star">✦</span></span><span class="hero-marquee-item">TELEGRAM-МАРКЕТИНГ<span class="hero-marquee-star">✦</span></span></div>
+          </div>
+        </section>
+        <section class="stats" id="stats">
+          <div class="container">
+            <div class="stats-head">
+              <h2 class="stats-title">Цифры, которыми <span class="gradient-text">мы гордимся</span></h2>
+            </div>
+            <div class="stats-grid">
+              <div class="stat">
+                <div class="stat-value"><span>25+</span></div>
+                <div class="stat-label">Запущенных проектов</div>
+              </div>
+              <div class="stat">
+                <div class="stat-value"><span>73%</span></div>
+                <div class="stat-label">Клиентов возвращаются</div>
+              </div>
+              <div class="stat">
+                <div class="stat-value"><span>&gt;2</span></div>
+                <div class="stat-label">Лет на рынке</div>
+              </div>
+              <div class="stat">
+                <div class="stat-value"><span>240%</span></div>
+                <div class="stat-label">Средний рост продаж</div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div class="section-divider" aria-hidden="true"><span class="section-divider-line"></span><span class="section-divider-star">✦</span><span class="section-divider-line"></span></div>
+        <section class="section services" id="services">
+          <div class="container">
+            <div class="services-head">
+              <div>
+                <div class="section-eyebrow reveal" style="transition-delay: 0s;">На чём мы специализируемся</div>
+                <h2 class="section-title reveal" data-delay="0.05" style="transition-delay: 0.05s;">Наши <span class="muted">направления</span></h2>
+              </div>
+            </div>
+            <div class="dir-list">
+              <article class="dir reveal" data-delay="0.00" style="--dir-accent: var(--accent); transition-delay: 0s;">
+                <div class="dir-icon" aria-hidden="true"><svg viewbox="0 0 72 72" width="100%" height="100%" aria-hidden="true"><defs><lineargradient id="si-promo-a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9d2e"></stop><stop offset="1" stop-color="#ff3d00"></stop></lineargradient><lineargradient id="si-promo-b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffbe4d"></stop><stop offset="1" stop-color="#ff6a1a"></stop></lineargradient></defs><g filter="url(#si-shadow)"><rect x="6" y="26" width="40" height="28" rx="9" fill="url(#si-promo-a)"></rect><path d="M22 34.5l11 5.5-11 5.5z" fill="#0c0a08"></path></g><rect x="30" y="10" width="32" height="32" rx="10" fill="none" stroke="url(#si-promo-b)" stroke-width="4"></rect><circle cx="46" cy="26" r="7.5" fill="none" stroke="url(#si-promo-b)" stroke-width="4"></circle><circle cx="55.5" cy="16.5" r="2.6" fill="#ffbe4d"></circle><filter id="si-shadow" x="-30%" y="-30%" width="160%" height="160%"><fedropshadow dx="0" dy="3" stddeviation="3" flood-color="#ff3d00" flood-opacity="0.45"></fedropshadow></filter></svg></div>
+                <div class="dir-main">
+                  <h3 class="dir-title"><span class="dir-title-name">Продвижение</span></h3>
+                  <p class="dir-desc"><span class="dir-desc-dash" aria-hidden="true">—</span> Комплексное продвижение вашего бренда в медиа-пространстве. Конвертируем <strong class="dir-em">внимание</strong> вашей аудитории в системный поток заявок через контент-маркетинг и проявленность.</p>
+                  <p class="dir-highlight"><span class="dir-highlight-dash" aria-hidden="true">—</span>первые заявки уже через 14 дней</p>
+                  <div class="dir-tags"><span class="dir-tag">Таргет</span><span class="dir-tag">SEO</span><span class="dir-tag">Контент-маркетинг</span></div>
+                </div>
+                <a class="dir-cta" aria-label="Начать проект: Продвижение" href="#contact"><span>Начать проект</span><svg width="18" height="18" viewbox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+                <div class="dir-glow"></div>
+              </article>
+              <article class="dir reveal" data-delay="0.06" style="--dir-accent: var(--accent2); transition-delay: 0.06s;">
+                <div class="dir-icon" aria-hidden="true"><svg viewbox="0 0 72 72" width="100%" height="100%" aria-hidden="true"><defs><lineargradient id="si-auto" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffbe4d"></stop><stop offset="1" stop-color="#ff6a1a"></stop></lineargradient></defs><g filter="url(#si-shadow2)"><line x1="36" y1="8" x2="36" y2="16" stroke="url(#si-auto)" stroke-width="3.2" stroke-linecap="round"></line><circle cx="36" cy="7" r="3" fill="#ffbe4d"></circle><rect x="16" y="16" width="40" height="32" rx="10" fill="none" stroke="url(#si-auto)" stroke-width="4"></rect><circle cx="28" cy="30" r="4" fill="url(#si-auto)"></circle><circle cx="44" cy="30" r="4" fill="url(#si-auto)"></circle><line x1="27" y1="40" x2="45" y2="40" stroke="url(#si-auto)" stroke-width="3.2" stroke-linecap="round"></line><line x1="14" y1="28" x2="14" y2="36" stroke="url(#si-auto)" stroke-width="3.2" stroke-linecap="round"></line><line x1="58" y1="28" x2="58" y2="36" stroke="url(#si-auto)" stroke-width="3.2" stroke-linecap="round"></line><line x1="36" y1="48" x2="36" y2="54" stroke="url(#si-auto)" stroke-width="3.2"></line><line x1="26" y1="58" x2="46" y2="58" stroke="url(#si-auto)" stroke-width="4" stroke-linecap="round"></line></g><filter id="si-shadow2" x="-30%" y="-30%" width="160%" height="160%"><fedropshadow dx="0" dy="3" stddeviation="3" flood-color="#ff6a1a" flood-opacity="0.45"></fedropshadow></filter></svg></div>
+                <div class="dir-main">
+                  <h3 class="dir-title"><span class="dir-title-name">Автоматизация</span></h3>
+                  <p class="dir-desc"><span class="dir-desc-dash" aria-hidden="true">—</span> Сохраняем от <strong class="dir-num">30 ч/нед</strong> на рутинных задачах и действиях. Используем инновационные разработки нашего агентства и AI-агентов для полного контроля заявок вашего бизнеса.</p>
+                  <div class="dir-tags"><span class="dir-tag">CRM-системы</span><span class="dir-tag">Чат-боты</span><span class="dir-tag">ИИ-ассистент</span></div>
+                </div>
+                <a class="dir-cta" aria-label="Начать проект: Автоматизация" href="#contact"><span>Начать проект</span><svg width="18" height="18" viewbox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+                <div class="dir-glow"></div>
+              </article>
+              <article class="dir reveal" data-delay="0.12" style="--dir-accent: var(--accent3); transition-delay: 0.12s;">
+                <div class="dir-icon" aria-hidden="true"><svg viewbox="0 0 72 72" width="100%" height="100%" aria-hidden="true"><defs><radialgradient id="si-blob" cx="0.4" cy="0.35" r="0.8"><stop offset="0" stop-color="#ffbe4d"></stop><stop offset="0.55" stop-color="#ff7a18"></stop><stop offset="1" stop-color="#ff3d00"></stop></radialgradient><lineargradient id="si-brush" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd9a0"></stop><stop offset="1" stop-color="#ff6a1a"></stop></lineargradient></defs><g filter="url(#si-shadow3)"><path d="M20 18c10-6 24-4 28 6 4 9-2 16-9 19-8 3-19 4-24-3-5-8-4-18 5-22z" fill="url(#si-blob)" opacity="0.92"></path><circle cx="50" cy="48" r="3" fill="#ff9d2e"></circle><circle cx="18" cy="46" r="2" fill="#ffbe4d"></circle><rect x="40" y="40" width="6" height="22" rx="3" transform="rotate(38 43 51)" fill="url(#si-brush)"></rect><path d="M52 56l6 6-3 3-6-6z" fill="#221913"></path></g><filter id="si-shadow3" x="-30%" y="-30%" width="160%" height="160%"><fedropshadow dx="0" dy="3" stddeviation="3" flood-color="#ff3d00" flood-opacity="0.4"></fedropshadow></filter></svg></div>
+                <div class="dir-main">
+                  <h3 class="dir-title"><span class="dir-title-name">Визуальный дизайн</span></h3>
+                  <p class="dir-desc"><span class="dir-desc-dash" aria-hidden="true">—</span> Заставляем ваш бренд сиять и запоминаться в памяти клиента. Создаём <strong class="dir-em">фирменный</strong> стиль, упаковку и маркетинговые материалы для высокочековых продаж.</p>
+                  <div class="dir-tags"><span class="dir-tag">Брендинг</span><span class="dir-tag">Сайты</span><span class="dir-tag">Упаковка</span></div>
+                </div>
+                <a class="dir-cta" aria-label="Начать проект: Визуальный дизайн" href="#contact"><span>Начать проект</span><svg width="18" height="18" viewbox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+                <div class="dir-glow"></div>
+              </article>
+              <article class="dir reveal" data-delay="0.18" style="--dir-accent: var(--gold); transition-delay: 0.18s;">
+                <div class="dir-icon" aria-hidden="true"><svg viewbox="0 0 72 72" width="100%" height="100%" aria-hidden="true"><defs><lineargradient id="si-lead" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffbe4d"></stop><stop offset="1" stop-color="#ff6a1a"></stop></lineargradient><lineargradient id="si-badge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9d2e"></stop><stop offset="1" stop-color="#ff3d00"></stop></lineargradient></defs><g filter="url(#si-shadow4)"><circle cx="20" cy="24" r="6" fill="url(#si-lead)" opacity="0.55"></circle><path d="M10 46c0-6 4.5-10 10-10s10 4 10 10z" fill="url(#si-lead)" opacity="0.55"></path><circle cx="32" cy="26" r="8" fill="url(#si-lead)"></circle><path d="M18 52c0-8 6.3-14 14-14s14 6 14 14z" fill="url(#si-lead)"></path></g><g filter="url(#si-shadow4)"><rect x="40" y="8" width="28" height="20" rx="10" fill="url(#si-badge)"></rect><text x="51" y="18" text-anchor="middle" dominant-baseline="central" font-family="Unbounded, sans-serif" font-size="12" font-weight="800" fill="#0c0a08">3x</text><path d="M61 21l3-6 3 6z" fill="#0c0a08"></path></g><filter id="si-shadow4" x="-30%" y="-30%" width="160%" height="160%"><fedropshadow dx="0" dy="3" stddeviation="3" flood-color="#ff6a1a" flood-opacity="0.45"></fedropshadow></filter></svg></div>
+                <div class="dir-main">
+                  <h3 class="dir-title"><span class="dir-title-name">Контент-завод</span><span class="badge gold dir-new">Флагман</span></h3>
+                  <p class="dir-desc"><span class="dir-desc-dash" aria-hidden="true">—</span> Берём на себя <strong class="dir-em">полный</strong> цикл создания массового вирусного контента в онлайн-индустрии для привлечения органического трафика в ваш бизнес.</p>
+                  <p class="dir-highlight"><span class="dir-highlight-dash" aria-hidden="true">—</span>первые заявки уже в течение 7 дней</p>
+                  <div class="dir-tags"><span class="dir-tag">Full продакшен</span><span class="dir-tag">Стратегия</span></div>
+                </div>
+                <a class="dir-cta" aria-label="Начать проект: Контент-завод" href="#contact"><span>Узнать больше</span><svg width="18" height="18" viewbox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+                <div class="dir-glow"></div>
+              </article>
+            </div>
+          </div>
+        </section>
+        <div class="section-divider" aria-hidden="true"><span class="section-divider-line"></span><span class="section-divider-star">✦</span><span class="section-divider-line"></span></div>
+        <section class="section advantages" id="advantages">
+          <div class="container">
+            <div class="adv-head">
+              <div class="section-eyebrow reveal" style="transition-delay: 0s;">Наши преимущества</div>
+              <h2 class="section-title reveal" data-delay="0.05" style="transition-delay: 0.05s;">Почему <span class="muted">выбирают <span class="adv-em">именно<svg class="adv-underline" viewbox="0 0 220 38" fill="none" preserveaspectratio="none" aria-hidden="true"><path class="adv-ul adv-ul-1" d="M5 16C52 27 150 28 215 11" pathlength="1"></path><path class="adv-ul adv-ul-2" d="M9 30C60 37 156 36 211 24" pathlength="1"></path></svg></span> нас</span></h2>
+            </div>
+            <div class="adv-ring reveal" data-delay="0.12" style="--adv-count: 5; transition-delay: 0.12s;">
+              <div class="adv-rotor">
+                <span class="adv-rim" aria-hidden="true"></span>
+                <span class="adv-spoke" aria-hidden="true" style="--i: 0;"></span>
+                <span class="adv-spoke" aria-hidden="true" style="--i: 1;"></span>
+                <span class="adv-spoke" aria-hidden="true" style="--i: 2;"></span>
+                <span class="adv-spoke" aria-hidden="true" style="--i: 3;"></span>
+                <span class="adv-spoke" aria-hidden="true" style="--i: 4;"></span>
+                <div class="adv-node" style="--i: 0;">
+                  <div class="adv-bubble">
+                    <h3 class="adv-title">ЧЕСТНОСТЬ</h3>
+                    <p class="adv-desc">Возвращаем 100% от стоимости пакета, если не выполнили обязательства.</p>
+                  </div>
+                </div>
+                <div class="adv-node" style="--i: 1;">
+                  <div class="adv-bubble">
+                    <h3 class="adv-title">ШТАБ</h3>
+                    <p class="adv-desc">Над амбициями вашего проекта будут работать 10+ профессионалов в своей нише.</p>
+                  </div>
+                </div>
+                <div class="adv-node" style="--i: 2;">
+                  <div class="adv-bubble">
+                    <h3 class="adv-title">ПОЗИЦИЯ</h3>
+                    <p class="adv-desc">Полная отчётность, доступ к рекламным кабинетам и еженедельные созвоны.</p>
+                  </div>
+                </div>
+                <div class="adv-node" style="--i: 3;">
+                  <div class="adv-bubble">
+                    <h3 class="adv-title">ЦЕХ</h3>
+                    <p class="adv-desc">От стратегии и позиционирования до построения отдела продаж — всё в одном месте.</p>
+                  </div>
+                </div>
+                <div class="adv-node" style="--i: 4;">
+                  <div class="adv-bubble">
+                    <h3 class="adv-title">АДАПТАЦИЯ</h3>
+                    <p class="adv-desc">Запускаем рекламу за 48 часов и быстро адаптируемся к изменениям рынка.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="adv-hub"><span class="adv-hub-num gradient-text">5</span><span class="adv-hub-text">причин<br>выбрать нас</span></div>
+            </div>
+          </div>
+        </section>
+        <div class="section-divider" aria-hidden="true"><span class="section-divider-line"></span><span class="section-divider-star">✦</span><span class="section-divider-line"></span></div>
+        <section class="section cases" id="cases">
+          <div class="container">
+            <div class="cases-head">
+              <div class="section-eyebrow reveal" style="transition-delay: 0s;">Наши клиенты</div>
+              <h2 class="cases-title section-title reveal" data-delay="0.05" style="transition-delay: 0.05s;"><span class="cases-word">Кейсы</span> <span class="gradient-text">агентства</span></h2>
+            </div>
+            <div class="cases-gallery">
+              <figure class="case reveal" data-delay="0.00" style="transition-delay: 0s;">
+                <div class="case-frame"><img src="assets/cases/kaif.webp" alt="Клуб Кайф" loading="lazy" width="880" height="990"></div>
+                <figcaption class="case-cap"><span class="case-cap-num-wrap"><span class="case-cap-num gradient-text">100+</span></span><span class="case-cap-name">Клуб Кайф</span><span class="case-cap-sub">единиц контента</span></figcaption>
+              </figure>
+              <figure class="case reveal" data-delay="0.06" style="transition-delay: 0.06s;">
+                <div class="case-frame"><img src="assets/cases/phuket.webp" alt="Phuket Sabay Property" loading="lazy" width="880" height="990"></div>
+                <figcaption class="case-cap"><span class="case-cap-num-wrap"><span class="case-cap-num gradient-text">+37 млн ₽</span><svg class="case-cap-circle" viewbox="0 0 240 110" fill="none" preserveaspectratio="none" aria-hidden="true"><path class="case-cap-circle-path" d="M30 62 C 26 28, 100 16, 146 20 C 210 26, 228 50, 212 74 C 196 100, 120 108, 68 99 C 26 92, 14 64, 34 40" stroke="var(--accent2)" stroke-width="3.4" stroke-linecap="round" pathlength="1"></path></svg></span><span class="case-cap-name">Phuket Sabay Property</span><span class="case-cap-sub">выручки за 60 дней</span></figcaption>
+              </figure>
+              <figure class="case reveal" data-delay="0.12" style="transition-delay: 0.12s;">
+                <div class="case-frame"><img src="assets/cases/playa.webp" alt="Playa Steamers" loading="lazy" width="880" height="990"></div>
+                <figcaption class="case-cap"><span class="case-cap-num-wrap"><span class="case-cap-num gradient-text">4.9★</span></span><span class="case-cap-name">Playa Steamers</span><span class="case-cap-sub">рейтинг на Google в LA</span></figcaption>
+              </figure>
+              <figure class="case reveal case-wide" data-delay="0.18" style="transition-delay: 0.18s;">
+                <div class="case-frame"><img src="assets/cases/sunthai.webp" alt="Sunthai Property" loading="lazy" width="1320" height="742"></div>
+                <figcaption class="case-cap"><span class="case-cap-num-wrap"><span class="case-cap-num gradient-text">от 28 млн ฿</span></span><span class="case-cap-name">Sunthai Property</span><span class="case-cap-sub">чек премиум-вилл</span></figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+        <div class="section-divider" aria-hidden="true"><span class="section-divider-line"></span><span class="section-divider-star">✦</span><span class="section-divider-line"></span></div>
+        <section class="section packages" id="packages">
+          <div class="container">
+            <div class="pkg-head">
+              <div>
+                <div class="section-eyebrow reveal" style="transition-delay: 0s;">Тарифы</div>
+                <h2 class="section-title reveal" data-delay="0.05" style="transition-delay: 0.05s;">Пакеты <span class="muted">под ваш </span><span class="gradient-text">масштаб</span></h2>
+              </div>
+            </div>
+            <div class="pkg-grid">
+              <article class="pkg reveal pkg-hl" data-delay="0.00" style="--pkg-accent: var(--accent); transition-delay: 0s;">
+                <span class="pkg-pop">Хит</span>
+                <div class="pkg-name">Рост</div>
+                <div class="pkg-price">$3 000–5 000</div>
+                <ul class="pkg-features">
+                  <li>Упаковка бизнеса: позиционирование, УТП и маркетинговые смыслы</li>
+                  <li>Лендинг под ваш продукт</li>
+                  <li>Оформление и запуск Telegram-канала</li>
+                  <li>Упаковка и запуск дополнительных соцсетей</li>
+                </ul>
+                <a class="pkg-btn" href="#contact">Выбрать</a>
+              </article>
+              <article class="pkg reveal" data-delay="0.05" style="--pkg-accent: var(--accent2); transition-delay: 0.05s;">
+                <div class="pkg-name">Партнёрство</div>
+                <div class="pkg-price">от $5 000/мес + %</div>
+                <ul class="pkg-features">
+                  <li>Всё из пакета «Рост»</li>
+                  <li>Полное ведение соцсетей и системная проявленность</li>
+                  <li>Целенаправленная работа с личным брендом</li>
+                  <li>Контент-завод под запрос</li>
+                </ul>
+                <a class="pkg-btn" href="#contact">Выбрать</a>
+              </article>
+              <article class="pkg reveal" data-delay="0.10" style="--pkg-accent: var(--accent3); transition-delay: 0.1s;">
+                <div class="pkg-name">Enterprise</div>
+                <div class="pkg-price">индивидуально</div>
+                <ul class="pkg-features">
+                  <li>Всё из пакета «Партнёрство»</li>
+                  <li>Личное включение основателя в процессы и продвижение компании</li>
+                  <li>Настройка всех рекламных каналов</li>
+                  <li>Выход на международный рынок</li>
+                  <li>Сопровождение привлечения инвестиций</li>
+                  <li>Ретейнер под задачу</li>
+                  <li>Квартальные стратсессии и приоритет</li>
+                </ul>
+                <a class="pkg-btn" href="#contact">Выбрать</a>
+              </article>
+            </div>
+          </div>
+        </section>
+        <div class="section-divider" aria-hidden="true"><span class="section-divider-line"></span><span class="section-divider-star">✦</span><span class="section-divider-line"></span></div>
+        <section class="process" id="process">
+          <div class="proc-pin">
+            <div class="proc-intro">
+              <div class="section-eyebrow">Как мы работаем</div>
+              <h2 class="proc-h2">Клиентский <span class="muted">путь</span></h2>
+              <blockquote class="proc-quote">Мы создали понятный для вас путь сотрудничества — <strong>прозрачный и надёжный</strong></blockquote>
+              <span class="proc-scroll-hint">Листайте карточки <span class="proc-scroll-arrow">→</span></span>
+            </div>
+            <div class="proc-planets" aria-hidden="true"><span class="proc-planet proc-planet--saturn"><span class="proc-planet-ring"></span></span><span class="proc-planet proc-planet--mars"></span><span class="proc-planet proc-planet--neptune"></span><span class="proc-planet proc-planet--gas"></span></div>
+            <div class="proc-track" tabindex="0" aria-label="Этапы работы" role="region">
+              <article class="proc-panel">
+                <span class="proc-panel-step">01</span>
+                <div class="proc-panel-body">
+                  <h3 class="proc-panel-title"><span class="proc-panel-title-main">Первый</span><span class="proc-panel-title-sub">контакт</span></h3>
+                  <p class="proc-panel-desc">— Оставьте заявку через форму сайта и мы с вами свяжемся удобным вам способом.</p>
+                </div>
+                <span class="proc-panel-glow" aria-hidden="true"></span>
+              </article>
+              <article class="proc-panel">
+                <span class="proc-panel-step">02</span>
+                <div class="proc-panel-body">
+                  <h3 class="proc-panel-title"><span class="proc-panel-title-main">Знакомство</span></h3>
+                  <p class="proc-panel-desc">— За 20 минут созвона разберём вашу ситуацию и оценим потенциальный бюджет на проект.</p>
+                </div>
+                <span class="proc-panel-glow" aria-hidden="true"></span>
+              </article>
+              <article class="proc-panel">
+                <span class="proc-panel-step">03</span>
+                <div class="proc-panel-body">
+                  <h3 class="proc-panel-title"><span class="proc-panel-title-main">Стратегия</span></h3>
+                  <p class="proc-panel-desc">— Высылаем бриф вместе с дорожной картой и KPI (CAC, LTV, конверсия).</p>
+                </div>
+                <span class="proc-panel-glow" aria-hidden="true"></span>
+              </article>
+              <article class="proc-panel">
+                <span class="proc-panel-step">04</span>
+                <div class="proc-panel-body">
+                  <h3 class="proc-panel-title"><span class="proc-panel-title-main">Договор</span></h3>
+                  <p class="proc-panel-desc">— Готовим юридический договор и чёткий расчёт бюджета под проект.</p>
+                </div>
+                <span class="proc-panel-glow" aria-hidden="true"></span>
+              </article>
+              <article class="proc-panel">
+                <span class="proc-panel-step">05</span>
+                <div class="proc-panel-body">
+                  <h3 class="proc-panel-title"><span class="proc-panel-title-main">Стратегическая</span><span class="proc-panel-title-sub">сессия</span></h3>
+                  <p class="proc-panel-desc">— Утверждаем задачи, сроки и каналы связи. — Переводим проект в работу.</p>
+                </div>
+                <span class="proc-panel-glow" aria-hidden="true"></span>
+              </article>
+              <article class="proc-panel">
+                <span class="proc-panel-step">06</span>
+                <div class="proc-panel-body">
+                  <h3 class="proc-panel-title"><span class="proc-panel-title-main">Настройка</span></h3>
+                  <p class="proc-panel-desc">— Аналитический обзор каждые 7 дней, CRO и масштабирование бюджета на работающих связках.</p>
+                </div>
+                <span class="proc-panel-glow" aria-hidden="true"></span>
+              </article>
+            </div>
+          </div>
+        </section>
+        <div class="section-divider" aria-hidden="true"><span class="section-divider-line"></span><span class="section-divider-star">✦</span><span class="section-divider-line"></span></div>
+        <section class="section contact" id="contact">
+          <div class="container contact-grid">
+            <div class="contact-left">
+              <div class="section-eyebrow reveal" style="transition-delay: 0s;">Начните прямо сейчас</div>
+              <h2 class="section-title reveal" data-delay="0.05" style="transition-delay: 0.05s;">Заполните анкету <span class="gradient-text">для заявки</span></h2>
+              <div class="contact-bonus reveal" data-delay="0.12" style="transition-delay: 0.12s;">
+                <div class="contact-slot">
+                  <div class="slot">
+                    <div class="slot-head">
+                      <div class="slot-eyebrow">Бонус-игра · демо</div>
+                      <h3 class="slot-title">Попытай свою удачу!</h3>
+                      <p class="slot-subtitle">Демо мини-игры: попробуйте собрать 3 логотипа. Реальные призы не выдаются.</p>
+                    </div>
+                    <div class="slot-reels">
+                      <div class="slot-reel">
+                        <div class="slot-strip">
+                          <div class="slot-cell"><img class="slot-logo" src="assets/images/logo.svg" alt="Core Agency" draggable="false"></div>
+                        </div>
+                      </div>
+                      <div class="slot-reel">
+                        <div class="slot-strip">
+                          <div class="slot-cell"><img class="slot-logo" src="assets/images/logo.svg" alt="Core Agency" draggable="false"></div>
+                        </div>
+                      </div>
+                      <div class="slot-reel">
+                        <div class="slot-strip">
+                          <div class="slot-cell"><img class="slot-logo" src="assets/images/logo.svg" alt="Core Agency" draggable="false"></div>
+                        </div>
+                      </div>
+                    </div>
+                    <button class="slot-btn" type="button">КРУТИТЬ</button>
+                    <div class="slot-tries" aria-live="polite">Осталось попыток: 3</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="contact-form-wrap reveal" data-delay="0.1" style="transition-delay: 0.1s;">
+              <div class="contact-form" role="form" aria-label="Демонстрационная анкета">
+                <div class="field-row">
+                  <label class="field"><span>Имя и фамилия</span><input type="text" placeholder="Иван Иванов" class="" autocomplete="off"></label>
+                  <label class="field"><span>Телефон</span><input type="tel" placeholder="+7 000 000-00-00" class="" autocomplete="off"></label>
+                </div>
+                <div class="field-row">
+                  <label class="field"><span>Email</span><input type="email" placeholder="email@mail.com" class="" autocomplete="off"></label>
+                  <label class="field"><span>Телеграм</span><input type="text" placeholder="@username" class="" autocomplete="off"></label>
+                </div>
+                <div class="field-row">
+                  <label class="field"><span>Что вы хотите получить от сотрудничества с нами?</span><small class="field-hint">Ваши цели и ожидания</small><textarea rows="5" placeholder="Расскажите, какого результата ждёте..." class="" autocomplete="off"></textarea></label>
+                  <label class="field"><span>На каком этапе находится ваш проект или бизнес сейчас?</span><small class="field-hint">Кратко опишите текущую ситуацию и существующие проблемы</small><textarea rows="5" placeholder="Например: есть продукт, но не выстроен поток заявок..." class="" autocomplete="off"></textarea></label>
+                </div>
+                <label class="field"><span>Промокод (если есть)</span><input type="text" placeholder="Необязательное демо-поле" autocomplete="off"></label>
+                <div class="field-row contact-prefs">
+                  <div class="field entity-field">
+                    <span>Удобный способ для связи</span>
+                    <div class="entity-radio" role="radiogroup" aria-label="Удобный способ связи">
+                      <button type="button" role="radio" aria-checked="false" class="entity-pick"><span class="entity-box" aria-hidden="true"></span>Telegram</button>
+                      <button type="button" role="radio" aria-checked="false" class="entity-pick"><span class="entity-box" aria-hidden="true"></span>E-mail</button>
+                      <button type="button" role="radio" aria-checked="false" class="entity-pick"><span class="entity-box" aria-hidden="true"></span>WhatsApp</button>
+                    </div>
+                  </div>
+                  <div class="field entity-field">
+                    <span>В каком лице вы к нам обращаетесь?</span>
+                    <div class="entity-radio" role="radiogroup" aria-label="В каком лице вы к нам обращаетесь">
+                      <button type="button" role="radio" aria-checked="false" class="entity-pick"><span class="entity-box" aria-hidden="true"></span>Частное лицо</button>
+                      <button type="button" role="radio" aria-checked="false" class="entity-pick"><span class="entity-box" aria-hidden="true"></span>Компания</button>
+                    </div>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-primary contact-submit">Отправить заявку (демо)</button>
+                <p class="demo-note" id="form-status" role="status">Демонстрационная форма. Введённые данные не отправляются и не сохраняются.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="footer" id="footer">
+        <div class="container">
+          <div class="footer-top">
+            <div class="footer-brand">
+              <a href="#hero" class="footer-logo"><img src="assets/images/logo.svg" class="nav-logo-mark" alt="Core Agency">Core<span>Agency</span></a>
+              <p class="footer-tagline">Маркетинговое агентство полного цикла в Москве и Санкт-Петербурге. Растим прибыль через бренд.</p>
+            </div>
+            <div class="footer-contacts"><a href="tel:+79956285154">+7 995 628 51 54</a><a href="mailto:coreagcy@gmail.com">coreagcy@gmail.com</a><a href="https://t.me/filbaki" target="_blank" rel="noreferrer">Telegram | @filbaki</a></div>
+          </div>
+          <div class="footer-bottom">
+            <p>© 2026 Core Agency · Маркетинговое агентство полного цикла</p>
+            <p class="demo-note">Демонстрационная версия сайта</p>
+          </div>
+        </div>
+      </footer>
+      <audio src="assets/audio/site-music.mp3" loop="" preload="none"></audio>
+      <button class="music-toggle" aria-label="Включить музыку" title="Включить музыку" type="button" aria-pressed="false"><span class="music-bars" aria-hidden="true"><span></span><span></span><span></span><span></span></span></button>
+    </div>
+  
+</body>
+</html>
